@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eco Cycle</title>
+</head>
+<body>
+
+<header>
+  <h1>Eco Cycle</h1>
+  <p>منتجات يدوية وصديقة للبيئة</p>
+</header>
+
+<section class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>حقيبة معاد تدويرها</h3>
+    <p>15$</p>
+    <button onclick="buy()">اشترِ الآن</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>إكسسوارات بيئية</h3>
+    <p>10$</p>
+    <button onclick="buy()">اشترِ الآن</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200">
+    <h3>حرف خشبية</h3>
+    <p>20$</p>
+    <button onclick="buy()">اشترِ الآن</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Eco Cycle</p>
+</footer>
+
+</body>
+</html>body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f9f4;
+}
+
+header {
+  background: linear-gradient(135deg, #2e7d32, #66bb6a);
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+button:hover {
+  background: darkgreen;
+}
+
+footer {
+  text-align: center;
+  background: green;
+  color: white;
+  padding: 20px;
+}function buy() {
+  alert("شكراً لدعمك Eco Cycle 🌱");
+}
